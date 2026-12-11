@@ -566,3 +566,6 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 400; margin: 0; text
   .js .stage.is-closed .stage__curtain--r { transform: translateX(calc(100% - var(--rest))) scaleX(-1); }
   .js .stage.is-closed .stage__content { opacity: 1; transform: none; }
 }
+
+/* The home page's questions: a line to the full Questions and support page (December 10, 2026). */
+.faq__more { max-width: 70ch; margin: var(--space-3, 1.5rem) 0 0; color: var(--on-paper-2); }
